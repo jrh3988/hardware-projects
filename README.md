@@ -10,6 +10,8 @@
 
 **Result:** Temperatures drastically dropped. Games such as Overwatch, Apex Legends, and Fortnite went from high 80's to 50-60 degrees. 
 
+**Note:** I forgot to take a picture of the new thermal paste applied onto the GPU, hence why it is not attached in photos.
+
 
 ## Photos
 <h3 align="center">RTX 2070 MSI</h3>
