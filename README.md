@@ -6,7 +6,7 @@
 
 **What I found:** Dried thermal paste and a lot of dust.
 
-**What I did:** Removed the GPU from my PC, opened it, and wiped off old thermal paste from CPU and heat sink, as well as blowing and removing excess amounts of dust. 
+**What I did:** Removed the GPU from my PC, opened it, and wiped off old thermal paste from GPU and heat sink, as well as blowing and removing excess amounts of dust. 
 
 **Result:** Temperatures drastically dropped. Games such as Overwatch, Apex Legends, and Fortnite went from high 80's to 50-60 degrees. 
 
