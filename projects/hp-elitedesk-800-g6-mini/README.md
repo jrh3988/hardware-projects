@@ -64,6 +64,64 @@
 
 ## Photos
 
+<h3 align="center">The Hard Drive</h3>
+
+<p align="center">
+  <img width="600" alt="Seagate_2TB_HDD_Portfolio_Redacted" src="https://github.com/user-attachments/assets/b5bdb15c-b9e4-45dd-834c-0bea17390b9a" />
+</p>
+
+<h3 align="center">Hard Drive Installed Into Caddy</h3>
+
+<p align="center">
+  <img width="600" alt="Detailed Hard Drive Teardown Assembly" src="https://github.com/user-attachments/assets/2e9cf964-66b2-49fa-a3ae-cad8fd3aee74" />
+</p>
+
+<h3 align="center">Caddy Installed Into PC</h3>
+
+<p align="center">
+  <img width="600"  alt="Detailed Mini Computer Internals Assembly" src="https://github.com/user-attachments/assets/8efc4bd0-7617-46c8-99fe-1e8c19caeb11" />
+</p>
+
+<h3 align="center">Locating Disk Partition and Formatting</h3>
+
+<p align="center">
+  <img width="600" alt="623e0d01-0ad4-4967-9fd1-e9b593f939f9" src="https://github.com/user-attachments/assets/f1315947-fd1b-40c1-8798-1bb575b7d52a" />
+</p>
+
+<h3 align="center">Finding Newly Installed Drive to Format</h3>
+
+<p align="center">
+  <img width="600" alt="7bfd923d-e7f5-45ef-bad1-a639fd44869b" src="https://github.com/user-attachments/assets/7a240e65-5ab9-4890-a309-e54fb045aabd" />
+</p>
+
+<h3 align="center">Going Through Setup Wizard</h3>
+
+<p align="center">
+  <img width="600" alt="f3f3405c-ddc6-47e9-b243-64f1478b3302" src="https://github.com/user-attachments/assets/cd2779cc-0345-45e8-8362-2a7fb3d2d9ae" />
+</p>
+
+<h3 align="center">Drive Recognized By Windows </h3>
+
+<p align="center">
+  <img width="600" alt="bb240fb6-012d-47df-8766-515ce3841e84" src="https://github.com/user-attachments/assets/ead8c727-9e76-4265-bca1-d426c179516f" />
+</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Hard Drive Caddy Installation
 
 
