@@ -1,4 +1,8 @@
-# HP EliteDesk 800 G6 Mini (65W): Cleaning
+# HP EliteDesk 800 G6 Mini
+
+[Cleaning and Repasting](#cleaning-and-repasting) · [Hard Drive Installation](#hard-drive-installation) · [Hard Drive Caddy Installation](#hard-drive-caddy-installation)
+
+## Cleaning and Repasting
 
 **Why:** I bought this PC used for my homelab projects. The previous owner did dust the machine but at some points I did start seeing my CPU temps spike when doing basic performance tasks, leading me to believe that the PC was in need of repasting. I also had not cleaned the device since I had gotten it, making this a perfect change to also clean out any dust in fans.
 
@@ -45,6 +49,8 @@
 <p align="center">
   <img width="600" alt="Top-Down HP Mini PC Motherboard Teardown" src="https://github.com/user-attachments/assets/31bad881-6471-4de7-83e7-45bdf4137999" />
 </p>
+
+# HP EliteDesk 800 G6 Mini (65W): Cleaning
 
 
 
