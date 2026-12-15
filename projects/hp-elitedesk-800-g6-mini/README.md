@@ -52,6 +52,18 @@
 
 # Hard Drive Installation
 
+**Why:** I use my Mini PC as a JellyFin Media Server as well as just an image server so that I can access images among all my devices. This also let me cancel my iCloud subscription in order to store my images on the cloud. 
+
+**Drive:** Seagate ST2000LM007 2TB 2.5" SATA 5400 RPM Hard Drive
+
+**What I did:** Opened the Mini PC, disconnected and removed the hard drive caddy, installed the hard drive onto the caddy, reinstall the hard drive caddy, then initialized, partitioned, and formatted the hard drive for the operating system.
+
+**Result:** Windows detects the drive and makes it usable. 
+
+**Note:** My Mini PC did not come with a hard drive caddy. I had to research and purchase the caddy myself and ensure it works. If you have the same model as I do and want to but a caddy as well, ensure that you get a fan for the caddy as the 65W model does draw out more power and gets a lot hotter as opposed to the 30W version of the Mini PC.
+
+## Photos
+
 # Hard Drive Caddy Installation
 
 
