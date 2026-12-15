@@ -67,19 +67,20 @@
 <h3 align="center">The Hard Drive</h3>
 
 <p align="center">
-  <img width="600" alt="Seagate_2TB_HDD_Portfolio_Redacted" src="https://github.com/user-attachments/assets/b5bdb15c-b9e4-45dd-834c-0bea17390b9a" />
+  <img width="600" alt="Seagate Mobile HDD 2TB Product Shot" src="https://github.com/user-attachments/assets/28a7888c-80ff-4a14-b69b-64dd07155e92" />
 </p>
+
 
 <h3 align="center">Hard Drive Installed Into Caddy</h3>
 
 <p align="center">
-  <img width="600" alt="Detailed Hard Drive Teardown Assembly" src="https://github.com/user-attachments/assets/2e9cf964-66b2-49fa-a3ae-cad8fd3aee74" />
+  <img width="600" alt="Redacted Seagate HDD Assembly Close-Up" src="https://github.com/user-attachments/assets/e4035c27-6014-4f84-962f-26501e2ea0a0" />
 </p>
 
 <h3 align="center">Caddy Installed Into PC</h3>
 
 <p align="center">
-  <img width="600"  alt="Detailed Mini Computer Internals Assembly" src="https://github.com/user-attachments/assets/8efc4bd0-7617-46c8-99fe-1e8c19caeb11" />
+  <img width="600" alt="Detailed Mini PC Interior with Fan and Hard Drive" src="https://github.com/user-attachments/assets/167c0395-379f-4d98-82b4-1833bfedcda6" />
 </p>
 
 <h3 align="center">Locating Disk Partition and Formatting</h3>
@@ -107,32 +108,4 @@
 </p>
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # Hard Drive Caddy Installation
-
-
-
-
-
-
-
-
-
-
-
-
-
