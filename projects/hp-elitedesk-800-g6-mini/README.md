@@ -50,7 +50,9 @@
   <img width="600" alt="Top-Down HP Mini PC Motherboard Teardown" src="https://github.com/user-attachments/assets/31bad881-6471-4de7-83e7-45bdf4137999" />
 </p>
 
-# HP EliteDesk 800 G6 Mini (65W): Cleaning
+# Hard Drive Installation
+
+# Hard Drive Caddy Installation
 
 
 
