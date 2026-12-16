@@ -109,3 +109,46 @@
 
 
 # Hard Drive Caddy Installation
+
+**Why:** My mini PC did not come with a 2.5" SATA SSD tray, so I ended up purchasing a brand new tray and installed it onto my mini PC so I can install the hard drive I had bought for it.
+
+## Photos
+
+<h3 align="center">Hard Drive Caddy Top View</h3>
+
+<p align="center">
+  <img width="600" alt="Drive Caddy Top" src="https://github.com/user-attachments/assets/f3a6679f-f8a4-4d13-ac01-ffe829ae1d63" />
+</p>
+
+
+<h3 align="center">Hard Drive Caddy Bottom View</h3>
+
+<p align="center">
+  <img width="600" alt="Drive Caddy Bottom" src="https://github.com/user-attachments/assets/0591873e-90a6-48b4-bbbd-d46794b712c4" />
+</p>
+
+<h3 align="center">Hard Drive Caddy Ribbon Cable Connected</h3>
+
+<p align="center">
+  <img width="600" alt="Drive Caddy Connector" src="https://github.com/user-attachments/assets/991af09d-7ba7-4aba-8f1f-a967b61d6d6f" />
+</p>
+
+<h3 align="center">Hard Drive Caddy Fan Cable Connected</h3>
+
+<p align="center">
+  <img width="600" alt="Fan Connector" src="https://github.com/user-attachments/assets/f598b115-b8b1-435f-b3f6-0499ebc1a22a" />
+</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
