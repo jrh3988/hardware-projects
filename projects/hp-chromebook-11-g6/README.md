@@ -38,7 +38,7 @@
 
 **Why:** I wanted to practice the procedures taken in order to replace a Chromebook screen since I do want to obtain a seasonal job at some point working as IT at a school district. Screens are typically one of the few parts that are always being replaced due to the fact that kids tend to toss their bags around.
 
-**What I did:** I started by opening the computer, disconnecting the battery, taking the screen bezel off, and then disconnecting the screen from it connector.
+**What I did:** I started by opening the computer, disconnecting the battery, taking the screen bezel off, and then disconnecting the screen from its connector.
 
 ## Photos
 
