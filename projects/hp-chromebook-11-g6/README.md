@@ -1,6 +1,6 @@
 # HP Chromebook 11 G6
 
-[Battery Replacement](#battery-replacement) · [Screen Replacement](#na)
+[Battery Replacement](#battery-replacement) · [Screen Replacement](#screen-replacement)
 
 ## Battery Replacement
 
@@ -34,10 +34,48 @@
   <img width="600" alt="Battery Removed" src="https://github.com/user-attachments/assets/ff04ed48-3d6e-495c-a7cf-9761b8e73ff3" />
 </p>
 
-## Screen Replacement [will add soon]
+## Screen Replacement
 
-**Why:** 
+**Why:** I wanted to practice the procedures taken in order to replace a Chromebook screen since I do want to obtain a seasonal job at some point working as IT at a school district, and screens are typically something that is replaced pretty often when it comes to Chromebooks since kids do tend to throw around their backpacks.
 
-**What I did:** 
+**What I did:** I started by opening the computer, disconnecting the battery, taking the screen bezel off, and then disconnecting the screen from it connector.
 
 ## Photos
+
+<h3 align="center">Disconnecting Chromebook Speakers From Motherboard </h3>
+
+<p align="center">
+  <img width="600" alt="Removing Speakers" src="https://github.com/user-attachments/assets/893ec25b-3ca3-41b1-95a5-d735dac5284e" />
+</p>
+
+<h3 align="center">Bezel Off</h3>
+
+<p align="center">
+  <img width="600" alt="Bezel Off" src="https://github.com/user-attachments/assets/600699eb-c177-4b3b-a72f-b19c8df139b0" />
+</p>
+
+<h3 align="center">Disconnecting Screen From Chromebook</h3>
+
+<p align="center">
+  <img width="600" alt="Screen Connector" src="https://github.com/user-attachments/assets/0e4c3b74-b1fb-40fa-8bb1-6d0334764208" />
+</p>
+
+<h3 align="center">Screen Disconnected</h3>
+
+<p align="center">
+  <img width="600" alt="Screen Off" src="https://github.com/user-attachments/assets/a6c39407-52b0-4ba2-ac2a-5932a2619b44" />
+</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
