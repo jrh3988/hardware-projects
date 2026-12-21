@@ -6,7 +6,7 @@
 
 **Why:** I wanted to practice the basics skills of replacing an iPhone screen. I believe by me practicing on my old iPhone 11, I could put these fundamental skills to use on other iPhone models. I am also practicing little by little how to completely take out every part of this iPhone to eventually replace the glass back, which I am hoping to buy preassembled to save time. 
 
-**What I did:** Drained battery below 20%, turned iPhone off, pried screen open, disconnected screen. 
+**What I did:** Drained battery below 20%, turned iPhone off, pried screen open, disconnected battery, disconnected screen. 
 
 ## Photos
 
