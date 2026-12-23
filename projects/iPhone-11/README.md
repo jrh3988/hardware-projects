@@ -1,6 +1,6 @@
 # Apple iPhone 11
 
-[Screen Replacement](#screen-replacement) · [Battery Replacement](#battery-replacement)
+[Screen Replacement](#screen-replacement)
 
 ## Screen Replacement
 
@@ -41,5 +41,3 @@
 <p align="center">
   <img width="600" alt="Sensors Removed" src="https://github.com/user-attachments/assets/bc99b063-a306-4cad-afde-23080a745957" />
 </p>
-
-## Battery Replacement
