@@ -5,3 +5,4 @@ Devices I've opened up, repaired and cleaned.
 - [HP EliteDesk 800 G6 Mini](projects/hp-elitedesk-800-g6-mini/README.md)
 - [HP Chromebook 11 G6](projects/hp-chromebook-11-g6/README.md)
 - [iPhone 11](projects/iPhone-11/README.md)
+- [iPhone 6s](projects/iPhone-6s/README.md)
